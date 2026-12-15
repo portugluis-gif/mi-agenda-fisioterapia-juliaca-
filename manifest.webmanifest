@@ -1,0 +1,18 @@
+
+{
+  "id": "/mi-agenda-fisioterapia-juliaca-/",
+  "name": "Mi Agenda Fisioterapéutica - Juliaca",
+  "short_name": "Agenda Juliaca",
+  "description": "Agenda independiente para sábados y domingos.",
+  "lang": "es-PE",
+  "start_url": "/mi-agenda-fisioterapia-juliaca-/",
+  "scope": "/mi-agenda-fisioterapia-juliaca-/",
+  "display": "standalone",
+  "background_color": "#f4f6f2",
+  "theme_color": "#243b35",
+  "icons": [
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png"},
+    {"src":"icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
