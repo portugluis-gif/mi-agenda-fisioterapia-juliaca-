@@ -1,0 +1,8 @@
+AGENDA DE FISIOTERAPIA - JULIACA
+
+Horario continuo: sábados y domingos, de 06:45 a 21:00.
+Turnos de 45 minutos: 19 turnos por día. Último turno: 20:15 a 21:00.
+
+Para actualizar GitHub Pages, reemplaza en la raíz del repositorio los archivos index.html y sw.js por los de este paquete. Conserva manifest.webmanifest y los iconos que ya están en el repositorio.
+
+Importante: si ya registraste citas en esta agenda, descarga primero una copia de seguridad desde la aplicación. El nuevo horario usa una cuadrícula continua distinta; las citas antiguas con horas que no coincidan con los nuevos inicios pueden no aparecer en la cuadrícula, aunque siguen en el historial/respaldo.
